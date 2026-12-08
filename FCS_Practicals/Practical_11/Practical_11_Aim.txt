@@ -1,0 +1,13 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Gurvir Singh Sandhu | Roll No: 2610990715 | Group: G9
+Chitkara University
+
+PRACTICAL 11
+
+AIM:
+To create and configure a cloud-based virtual machine and perform basic Linux operations on it.
+
+DETAILS:
+Platform: Ubuntu VM on Google Cloud Compute Engine.
+
+Output and screenshots: see Practical_File_FCS_Gurvir.pdf in the FCS_Practicals folder.

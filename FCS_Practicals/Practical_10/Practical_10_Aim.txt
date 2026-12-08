@@ -1,0 +1,13 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Gurvir Singh Sandhu | Roll No: 2610990715 | Group: G9
+Chitkara University
+
+PRACTICAL 10
+
+AIM:
+To understand cloud computing service models (IaaS, PaaS and SaaS) and perform a simple cloud-based practical activity.
+
+DETAILS:
+Activity: create, save and share a document in Google Docs.
+
+Output and screenshots: see Practical_File_FCS_Gurvir.pdf in the FCS_Practicals folder.

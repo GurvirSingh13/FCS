@@ -1,0 +1,13 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Gurvir Singh Sandhu | Roll No: 2610990715 | Group: G9
+Chitkara University
+
+PRACTICAL 4
+
+AIM:
+Execute basic and user status commands and their options.
+
+DETAILS:
+Commands: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear.
+
+Output and screenshots: see Practical_File_FCS_Gurvir.pdf in the FCS_Practicals folder.

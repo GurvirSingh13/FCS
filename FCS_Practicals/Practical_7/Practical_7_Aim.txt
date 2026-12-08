@@ -1,0 +1,13 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Gurvir Singh Sandhu | Roll No: 2610990715 | Group: G9
+Chitkara University
+
+PRACTICAL 7
+
+AIM:
+To understand the basic concepts of version control and perform Git operations: repository creation, staging, committing and viewing commit history.
+
+DETAILS:
+Commands: git init, git status, git add, git commit, git log.
+
+Output and screenshots: see Practical_File_FCS_Gurvir.pdf in the FCS_Practicals folder.

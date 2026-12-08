@@ -1,0 +1,14 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Gurvir Singh Sandhu | Roll No: 2610990715 | Group: G9
+Chitkara University
+
+PRACTICAL 5
+
+AIM:
+Write programs to create and manage processes using fork(), exec() and wait(). Study parent-child relationships and process lifecycle behaviour in Linux.
+
+DETAILS:
+Programs: fork_demo.c, exec_demo.c, wait_demo.c
+Compile: gcc -Wall <file>.c -o <name>   Run: ./<name>
+
+Output and screenshots: see Practical_File_FCS_Gurvir.pdf in the FCS_Practicals folder.

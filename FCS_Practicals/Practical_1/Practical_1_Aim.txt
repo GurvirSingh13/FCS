@@ -1,0 +1,14 @@
+Fundamentals of Computer Science (26CSE0107)
+Name: Gurvir Singh Sandhu | Roll No: 2610990715 | Group: G9
+Chitkara University
+
+PRACTICAL 1
+
+AIM:
+Linux installation, configuration and customisation; basics of GCC, compilation and execution of a program; time stamping and automating execution using a makefile.
+
+DETAILS:
+Compile: gcc hello.c -o hello   Run: ./hello
+Makefile: make, ./test.exe, make clean
+
+Output and screenshots: see Practical_File_FCS_Gurvir.pdf in the FCS_Practicals folder.
